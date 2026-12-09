@@ -7,10 +7,16 @@ Standard library only; deterministic.
 
 import os
 
-ENTRY = (
-    "I'm at 2% battery, you're at 2% sleep, and somehow I'm the one "
+# The line is built from two named parts: the setup contrasts the phone's
+# low battery with the owner's low sleep, and the punchline turns the
+# blame around onto the owner for not charging it since Tuesday.
+SETUP = "I'm at 2% battery, you're at 2% sleep, and somehow I'm the one "
+
+PUNCHLINE = (
     "apologizing for dying first \u2014 you haven't plugged me in since Tuesday."
 )
+
+ENTRY = SETUP + PUNCHLINE
 
 
 def main() -> None:
